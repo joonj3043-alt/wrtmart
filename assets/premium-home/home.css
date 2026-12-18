@@ -78,3 +78,12 @@ summary{list-style:none;cursor:pointer;display:flex;justify-content:space-betwee
 .hero p{margin:17px 0 22px}
 }
 @media(min-width:951px){.heroCopy{width:55%;max-width:690px}.hero h1{font-size:clamp(36px,3.4vw,51px)}}
+
+.heroConsult{display:inline-flex;align-items:center;min-height:44px;margin-inline-start:16px;color:var(--navy);text-decoration:underline;text-underline-offset:4px;font-weight:750}
+.consult{padding-block:48px;background:#fff;border-bottom:1px solid var(--line)}
+.consult p{margin:0 0 16px;color:var(--muted)}
+.consultLinks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.consultLinks a{display:flex;align-items:center;justify-content:space-between;min-height:52px;border:1px solid var(--line);border-radius:10px;font-weight:750;padding:10px 16px;gap:8px;color:var(--navy)}
+.consultLinks a:hover{background:#ecf3ff;color:var(--blue)}
+.consultLinks a span{color:var(--blue)}
+@media(max-width:700px){.consult{padding-block:34px}.consultLinks{grid-template-columns:1fr;gap:9px}.heroConsult{font-size:14px;margin-inline-start:12px}.nav a{min-height:44px}}
