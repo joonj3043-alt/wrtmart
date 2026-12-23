@@ -1,0 +1,20 @@
+/* Shared F header for the two preparation pages; leave legacy product functions intact. */
+.f-header{position:relative;background:white;border-bottom:1px solid #dce5f0}
+.f-header .nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:21px 32px;gap:30px}
+.f-header .brand img{display:block;width:205px;height:auto;max-width:100%}
+.f-header .menu{display:flex;align-items:center;gap:32px;font-weight:700}
+.f-header .menu a{position:relative;display:block;padding:9px 3px;color:#34485c;white-space:nowrap}
+.f-header .menu a.current{color:#0757bb}.f-header .menu a.current:after{position:absolute;bottom:0;left:3px;right:3px;height:3px;content:"";background:#0757bb;border-radius:3px}
+.f-header .soon{display:block;text-align:center;font-size:11px;font-weight:600;color:#66788b;margin-top:-4px}
+.f-header .nav-cta{border-radius:10px;background:#0757bb;color:#fff;font-weight:700;padding:11px 19px;min-height:44px;white-space:nowrap}
+.f-prep-card{text-align:center;max-width:680px;margin:38px auto;padding:42px 24px;background:white;border:1px solid #d8e3ef;border-radius:22px;box-shadow:0 8px 24px #123b6809}
+.f-prep-card h1{font-size:clamp(28px,4.5vw,38px);line-height:1.25;letter-spacing:-.05em;margin:12px 0 8px;color:#142e49}
+.f-prep-card p{font-size:16px;color:#4b6077;margin:0 0 24px}
+.f-prep-icon{display:grid;place-items:center;margin:0 auto 12px;width:72px;height:72px;background:#eaf4ff;color:#0757bb;font-size:42px;border-radius:17px}
+.f-prep-tag{display:inline-block;color:#3e5d7a;background:#edf3f8;border-radius:8px;padding:5px 10px;font-size:14px;font-weight:700}
+.f-prep-button{display:inline-flex;align-items:center;justify-content:center;background:#0757bb;color:white;padding:12px 22px;border-radius:9px;min-height:44px;font-weight:750}
+.f-legacy-prep{max-width:1180px;margin:0 auto 36px;padding:0 22px}
+.f-legacy-prep>summary{border:1px solid #d8e3ef;background:white;color:#314f70;border-radius:11px;padding:14px 17px;text-align:center;font-weight:700;cursor:pointer;min-height:44px}
+.f-legacy-prep[open]>summary{margin-bottom:18px}
+@media(max-width:850px){.f-header .nav{gap:18px;padding:18px 24px}.f-header .brand img{width:175px}.f-header .menu{gap:20px}}
+@media(max-width:620px){.f-header .nav{padding:14px 16px 0;gap:9px 12px;flex-wrap:wrap}.f-header .brand{flex:1;min-width:0}.f-header .brand img{width:162px}.f-header .nav-cta{font-size:13px;padding:8px 13px}.f-header .menu{order:3;flex:0 0 100%;justify-content:space-around;gap:8px;border-top:1px solid #edf1f4;margin-top:5px;padding:5px 0 6px}.f-header .menu a{font-size:14px;padding:10px 6px 8px}.f-header .soon{font-size:10px}.f-prep-card{margin:22px 15px;padding:32px 16px}.f-legacy-prep{padding:0 15px}.f-legacy-prep>summary{font-size:14px}}

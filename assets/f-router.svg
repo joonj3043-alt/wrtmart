@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720" role="img" aria-labelledby="t d"><title id="t">인터넷 공유기 스튜디오 일러스트</title><desc id="d">남색 공간 위 실버색 인터넷 공유기와 부드러운 원형 전파 빛</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1e39"/><stop offset=".54" stop-color="#102f58"/><stop offset="1" stop-color="#091c34"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6caef6" stop-opacity=".62"/><stop offset=".55" stop-color="#427fc6" stop-opacity=".15"/><stop offset="1" stop-color="#1c4168" stop-opacity="0"/></radialGradient>
+ <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#31577d"/><stop offset="1" stop-color="#122c4c"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset=".7" stop-color="#c4d3e1"/><stop offset="1" stop-color="#8fa8bf"/></linearGradient>
+ <linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c3d5e6"/><stop offset="1" stop-color="#7d96b2"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#95adc4"/><stop offset="1" stop-color="#597a9b"/></linearGradient>
+ <linearGradient id="light"><stop stop-color="#71b8ff"/><stop offset="1" stop-color="#d8efff"/></linearGradient>
+ <linearGradient id="antenna" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d95af"/><stop offset=".3" stop-color="#e6edf4"/><stop offset=".72" stop-color="#c6d3e2"/><stop offset="1" stop-color="#809bb6"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <filter id="smallblur"><feGaussianBlur stdDeviation="4"/></filter>
+ <filter id="softglow"><feGaussianBlur stdDeviation="1.5"/></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#d3e5fa" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="800" height="720" fill="url(#bg)"/>
+<rect width="800" height="720" fill="url(#grid)"/>
+<ellipse cx="440" cy="306" rx="380" ry="295" fill="url(#glow)"/>
+<circle cx="435" cy="318" r="270" stroke="#b8daff" stroke-opacity=".13" fill="none"/>
+<circle cx="435" cy="318" r="219" stroke="#b8daff" stroke-opacity=".18" fill="none"/>
+<circle cx="435" cy="318" r="166" stroke="#c9e6ff" stroke-opacity=".22" fill="none"/>
+<path d="M84 589 346 470 800 567V720H0V626Z" fill="url(#desk)"/>
+<path d="M0 626 346 470 800 567" stroke="#9ec6f0" stroke-opacity=".23" stroke-width="2" fill="none"/>
+<ellipse cx="467" cy="552" rx="253" ry="66" fill="#061121" opacity=".62" filter="url(#blur)"/>
+<ellipse cx="462" cy="562" rx="216" ry="46" fill="#061121" opacity=".46" filter="url(#smallblur)"/>
+<!-- antennas behind housing, two distinct silhouettes -->
+<path d="M267 327 257 151Q258 134 274 134Q290 134 292 152L302 344Z" fill="url(#antenna)"/>
+<path d="M584 350 589 118Q590 102 605 102Q623 102 624 119L619 366Z" fill="url(#antenna)"/>
+<path d="M268 156 279 322M604 122 600 341" stroke="#f3f8fd" stroke-opacity=".56" stroke-width="2" stroke-linecap="round"/>
+<!-- angled injection molded silver body -->
+<path d="M181 419Q175 392 204 375L387 303Q406 295 433 299L668 349Q699 356 699 377L696 424Q695 443 672 453L477 543Q454 553 424 547L211 500Q185 493 181 471Z" fill="url(#front)"/>
+<path d="M425 466 698 368 696 424Q695 443 672 454L477 543Q452 553 425 547Z" fill="url(#side)"/>
+<path d="M181 419Q173 393 204 375L387 303Q406 295 433 299L668 349Q711 357 693 379L466 471Q447 478 422 473L211 428Q184 423 181 419Z" fill="url(#top)"/>
+<path d="M199 398Q192 407 214 415L425 462Q449 468 465 460L687 372" fill="none" stroke="#f6fbff" stroke-width="3" stroke-opacity=".79" stroke-linecap="round"/>
+<path d="M212 430 422 477Q449 483 469 474L669 393" fill="none" stroke="#263950" stroke-opacity=".24"/>
+<!-- top recess and airflow slots -->
+<path d="M300 378 404 336 609 379 501 421Z" fill="#afc1d2" opacity=".32"/>
+<g stroke="#718ba6" stroke-width="3" stroke-linecap="round" opacity=".49"><path d="m327 379 36-15"/><path d="m342 383 36-15"/><path d="m357 386 36-15"/><path d="m372 389 36-15"/><path d="m387 393 36-15"/><path d="m402 397 36-15"/><path d="m417 401 36-15"/><path d="m432 405 36-15"/><path d="m447 408 36-15"/></g>
+<!-- face subtle power indicators -->
+<path d="M223 462 387 498" fill="none" stroke="#536a84" stroke-width="4" stroke-linecap="round" opacity=".28"/>
+<g fill="url(#light)"><ellipse cx="233" cy="464" rx="4" ry="3"/><ellipse cx="251" cy="468" rx="4" ry="3"/><ellipse cx="269" cy="472" rx="4" ry="3"/></g>
+<g fill="#d1edff" filter="url(#softglow)" opacity=".78"><ellipse cx="233" cy="464" rx="6" ry="4"/><ellipse cx="251" cy="468" rx="6" ry="4"/><ellipse cx="269" cy="472" rx="6" ry="4"/></g>
+<path d="M490 510 663 428" stroke="#d3e7fa" stroke-opacity=".3" stroke-linecap="round"/>
+<!-- soft halos -->
+<path d="M435 201a117 117 0 0 1 92 43m-155 0a117 117 0 0 1 63-43" stroke="#dceeff" stroke-width="2" fill="none" opacity=".42" stroke-linecap="round"/>
+<path d="M435 176a154 154 0 0 1 123 61m-229 0a154 154 0 0 1 106-61" stroke="#c6e3ff" stroke-width="2" fill="none" opacity=".23" stroke-linecap="round"/>
+<g fill="#c6e6ff" opacity=".75"><circle cx="201" cy="167" r="2.5"/><circle cx="683" cy="236" r="2"/><circle cx="510" cy="86" r="2"/><circle cx="151" cy="389" r="1.5"/></g>
+</svg>
