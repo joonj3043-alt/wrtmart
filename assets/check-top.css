@@ -1,0 +1,20 @@
+
+/* Internet check only, no global theme/form changes. */
+.check-top[hidden],#default-internet-top[hidden]{display:none!important}
+.check-top{max-width:940px;margin:24px auto 26px;border:1px solid #dedfe4;border-radius:18px;overflow:hidden;background:#fff;text-align:center;color:#131d2f}
+.check-banner{background:#173982;color:#fff;padding:26px 28px 27px}
+.check-kicker{margin:0 0 22px;color:#c6dcff;font-size:16px;line-height:1.5;font-weight:500}
+.check-banner h1{margin:0;font-size:clamp(26px,3.2vw,32px);font-weight:800;line-height:1.38;letter-spacing:-.025em}
+.check-lede{margin:20px 0 24px;font-size:clamp(16px,2.2vw,20px);line-height:1.5;color:#e0ebff;font-weight:500}
+.check-cta{display:flex;min-height:64px;align-items:center;justify-content:center;width:100%;padding:13px 12px;border-radius:14px;background:#fff;color:#124299;font-size:19px;font-weight:750;line-height:1.3}
+.check-cta:hover{background:#edf3ff}
+.check-steps{padding:17px 17px 18px;background:#fff}
+.check-steps h2{margin:0 0 16px;font-size:21px;font-weight:800;line-height:1.45;color:#15191f}
+.check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0;gap:10px}
+.check-grid li{background:#f0f3fb;border-radius:14px;padding:13px 8px 12px;min-height:163px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#526176;line-height:1.4;font-size:15px}
+.check-grid .check-step-number{font-size:14px;font-weight:400}
+.check-grid svg{width:35px;height:35px;fill:none;stroke:#1e5cd1;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round;margin:4px 0}
+.check-grid strong{font-weight:750;color:#17202d;font-size:16px}
+@media(max-width:620px){.check-top{margin:14px auto 20px;border-radius:15px}.check-banner{padding:22px 14px 20px}.check-kicker{font-size:14px;margin-bottom:18px}.check-banner h1{font-size:clamp(23px,6.9vw,28px)}.check-lede{font-size:15px;margin:16px 0 20px}.check-cta{min-height:54px;font-size:17px;border-radius:12px}.check-steps{padding:14px 8px 12px}.check-steps h2{font-size:18px;margin-bottom:12px}.check-grid{gap:6px}.check-grid li{padding:12px 3px;min-height:142px;font-size:12px;gap:7px}.check-grid strong{font-size:13px;white-space:normal}.check-grid .check-step-number{font-size:12px}.check-grid svg{width:30px;height:30px}}
+
+.check-dedicated-form{grid-template-columns:minmax(0,1fr)}.check-dedicated-form .intent-panel[hidden]{display:none!important}.check-dedicated-form #intent-title{scroll-margin-top:16px}
