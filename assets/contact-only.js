@@ -1,0 +1,2 @@
+'use strict';
+(()=>{const h=document.querySelector('[data-co-title]');if(!h)return;const p=new URLSearchParams(location.search),intent=p.get('intent')==='change'?'change':'join';if(h.dataset.coTitle==='internet'){h.textContent=intent==='change'?'인터넷 변경 상담':'인터넷 가입 상담';document.querySelectorAll('.co-purpose a').forEach(a=>{if(a.dataset.intent===intent)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});}})();
